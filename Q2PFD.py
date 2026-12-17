@@ -17,7 +17,8 @@ from scipy.optimize import fsolve
 
 ##Part (a): Fitting data
 #Loading data
-df = pd.read_csv("/Users/alyakhalil/Downloads/sphere_drag_reference_data.csv")
+url = ("https://raw.githubusercontent.com/alya-khalil/pfd-cw/refs/heads/main/sphere_drag_reference_data.csv")
+df = pd.read_csv(url)
 Re = df["Re"].values
 CD = df["Cd"].values
 

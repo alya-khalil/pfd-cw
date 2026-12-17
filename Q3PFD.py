@@ -18,7 +18,9 @@ from scipy.optimize import curve_fit
 ##Part (a): Fitting models
 
 #Loading data
-df = pd.read_csv("/Users/alyakhalil/Downloads/Rheological_data/NaCl_0_XG/flow_data.csv", skiprows =1)
+
+url = ("https://raw.githubusercontent.com/alya-khalil/pfd-cw/refs/heads/main/Rheological_data/NaCl_0_XG/flow_data.csv")
+df = pd.read_csv(url, skiprows = 1)
 
 g_dot = df.iloc[:, 0].values
 mu = df.iloc[:, 2].values
@@ -237,4 +239,3 @@ plt.ylabel('Percentage difference (%)')
 plt.title('Difference Between Rheological Models')
 plt.grid()
 plt.show()
-
